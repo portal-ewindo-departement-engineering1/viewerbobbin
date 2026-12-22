@@ -21,6 +21,7 @@ window.EWINDO_CONFIG = {
   // (Boleh diisi keduanya; cocok salah satu = diizinkan.)
   allowedEmails: [
     // "ewindoengineer@gmail.com",
+    // "ferdidocapll@gmail.com",
     // "ferdi@ewindo.co.id"
   ],
   allowedDomains: [
