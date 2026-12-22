@@ -22,6 +22,7 @@ window.EWINDO_CONFIG = {
   allowedEmails: [
     // "ewindoengineer@gmail.com",
     // "ferdidocapll@gmail.com",
+    // "ardisugili11@gmail.com",
     // "ferdi@ewindo.co.id"
   ],
   allowedDomains: [
