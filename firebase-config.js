@@ -1,4 +1,3 @@
-
 const firebaseConfig = {
   apiKey: "AIzaSyC7v_22gCpG38-C7NKEyRz35EbOEOvA9RU",
   authDomain: "bobbin-ewindo.firebaseapp.com",
