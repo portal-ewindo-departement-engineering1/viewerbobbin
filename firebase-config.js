@@ -6,12 +6,12 @@
 // ==========================================================================
 window.EWINDO_CONFIG = {
   firebase: {
-    apiKey: "ISI_API_KEY",
-    authDomain: "ISI_PROJECT_ID.firebaseapp.com",
-    projectId: "ISI_PROJECT_ID",
-    storageBucket: "ISI_PROJECT_ID.firebasestorage.app",
-    messagingSenderId: "ISI_ANGKA",
-    appId: "ISI_APP_ID"
+    apiKey: "AIzaSyC7v_22gCpG38-C7NKEyRz35EbOEOvA9RU",
+    authDomain: "bobbin-ewindo.firebaseapp.com",
+    projectId: "bobbin-ewindo",
+    storageBucket: "bobbin-ewindo.firebasestorage.app",
+    messagingSenderId: "8014277201",
+    appId: "1:8014277201:web:44f8e9039f0584006ea670"
   },
 
   // Siapa yang boleh masuk?
@@ -20,8 +20,8 @@ window.EWINDO_CONFIG = {
   // - Isi allowedDomains  = semua email dari domain di daftar ini.
   // (Boleh diisi keduanya; cocok salah satu = diizinkan.)
   allowedEmails: [
-    // "budi@gmail.com",
-    // "sari@ewindo.co.id"
+    // "ewindoengineer@gmail.com",
+    // "engr&d@ewindo.co.id"
   ],
   allowedDomains: [
     // "ewindo.co.id"
